@@ -10,10 +10,21 @@ Play: https://nbwillcox.github.io/endlessCyberRunner/ (once Pages is enabled)
 |---|---|---|---|
 | Move left | `A` / `←` | Left stick / D-pad left | Tap left zone / swipe left |
 | Move right | `D` / `→` | Left stick / D-pad right | Tap right zone / swipe right |
-| Jump | `Space` / `↑` / `W` | A / Start | Tap center zone / swipe up |
+| Jump | `Space` / `↑` | A | Tap upper center / swipe up |
+| Slide | `S` / `↓` | B / D-pad down | Tap lower center / swipe down |
+| Pause | `Esc` / `P` | Start | Pause button |
 | Start / retry | `Enter` / `Space` | A / Start | Tap the button |
 
-Low obstacles (dumpsters, trash, barriers, robo-dogs, cats) can be jumped. Tall ones (vending machines, noodle carts, arrow boards, pedestrians) have to be dodged.
+The first key of each action can be rebound under **Controls**. The pause menu also has **Settings** (music and effects volume, graphics tier, motion blur, screen shake) and **Back to Arcade**. The game pauses itself when the window loses focus.
+
+Low obstacles (dumpsters, trash, barriers, robo-dogs, cats) can be jumped. Overhead ones (delivery drones, clearance booms) have to be slid under. Tall ones (vending machines, noodle carts, arrow boards, pedestrians) have to be dodged.
+
+## Things to chase
+
+- **Shards** — 10 points each.
+- **Power-ups** — magnet (pulls shards in for 8 s), shield (absorbs one crash), x2 (double score for 10 s).
+- **Combos** — every obstacle you go over or under adds to a streak worth up to 100 points a clear.
+- **Sectors** — every 600 m the city changes district (Neon Core, Jade Market, Ember Row, Ultraviolet) with a 250 point bonus.
 
 ## Rendering
 
@@ -63,6 +74,7 @@ src/weather.js        rain, wetness, lightning
 src/postfx.js         bloom and lens pass
 src/audio.js          synthesized music and effects
 src/config.js         quality tiers
+src/settings.js       volumes, toggles and key bindings
 src/leaderboard.js    local top 10
 src/character.js      procedural stand-in runner if the models cannot be fetched
 ```
