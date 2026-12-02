@@ -23,4 +23,11 @@ Under the following terms:
 No additional restrictions — you may not apply legal terms or technological
 measures that legally restrict others from doing anything the license permits.
 
+## Third-party assets (not covered by this license)
+
+The character models and animations (`Soldier.glb`, `Xbot.glb`) are the three.js
+example characters, originally from Mixamo. They are loaded at runtime from the
+three.js repository, are not part of this repository, and stay under their own
+terms. three.js itself is MIT licensed.
+
 Copyright (c) 2026 Nicholas Willcox (https://nictools.dev)
