@@ -8,10 +8,10 @@ Play: https://nbwillcox.github.io/endlessCyberRunner/ (once Pages is enabled)
 
 | Action | Keyboard | Gamepad | Touch |
 |---|---|---|---|
-| Move left | `A` / `←` | Left stick / D-pad left | Tap left zone / swipe left |
-| Move right | `D` / `→` | Left stick / D-pad right | Tap right zone / swipe right |
-| Jump | `Space` / `↑` | A | Tap upper center / swipe up |
-| Slide | `S` / `↓` | B / D-pad down | Tap lower center / swipe down |
+| Move left | `A` / `←` | Left stick / D-pad left | Thumb stick left |
+| Move right | `D` / `→` | Left stick / D-pad right | Thumb stick right |
+| Jump | `Space` / `↑` | A | Thumb stick up |
+| Slide | `S` / `↓` | B / D-pad down | Thumb stick down |
 | Pause | `Esc` / `P` | Start | Pause button |
 | Start / retry | `Enter` / `Space` | A / Start | Tap the button |
 
